@@ -28,9 +28,9 @@ Os valores podem variar um pouco conforme o computador e as versões das bibliot
 
 As 15 primeiras imagens do conjunto de teste. Acima de cada uma aparecem a classe prevista, a probabilidade que o modelo atribuiu a ela e a classe real. O título fica verde quando o modelo acerta e vermelho quando erra.
 
-O modelo acertou 14 das 15 imagens. O único erro foi um tênis (*Sneaker*) classificado como sandália (*Sandal*), com 70% de probabilidade. Entre os acertos, a menor probabilidade foi a da primeira camisa (*Shirt*), com 65%. As calças (*Trouser*) e o vestido (*Dress*) ficaram entre 99% e 100%.
+O modelo acertou 14 das 15 imagens. O único erro foi um tênis (*Sneaker*) classificado como sandália (*Sandal*), com 76% de probabilidade. Entre os acertos, a menor probabilidade foi a da primeira camisa (*Shirt*), também com 76%. As calças (*Trouser*) e o vestido (*Dress*) ficaram em praticamente 100%.
 
-A figura foi gerada em um treino diferente do da tabela acima, por isso as probabilidades podem não ser exatamente as mesmas ao executar o script.
+A figura e a tabela acima vêm da mesma execução do script.
 
 ## Como instalar
 
