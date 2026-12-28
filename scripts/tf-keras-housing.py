@@ -23,7 +23,7 @@ X_test = scaler.transform(X_test)
 keras.utils.set_random_seed(42)  # resultados reproduzíveis
 model = keras.models.Sequential([
     keras.Input(shape=X_train.shape[1:]),
-    keras.layers.Dense(30, activation="relu"),
+    keras.layers.Dense(50, activation="relu"),
     keras.layers.Dense(1)
 ])
 
@@ -38,7 +38,7 @@ model.compile(
 history = model.fit(
                     X_train, 
                     y_train, 
-                    epochs=20, 
+                    epochs=50, 
                     validation_data=(X_valid, y_valid)
                 )
 
