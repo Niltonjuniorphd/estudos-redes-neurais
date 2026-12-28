@@ -22,6 +22,16 @@ Rede densa com uma camada oculta de 100 neurônios (79.510 parâmetros), treinad
 
 Os valores podem variar um pouco conforme o computador e as versões das bibliotecas.
 
+#### Previsões em imagens de teste
+
+![Grade com 15 imagens de teste do Fashion MNIST, com a classe prevista e a classe real de cada uma](image/README/1798474763801.png)
+
+As 15 primeiras imagens do conjunto de teste. Acima de cada uma aparecem a classe prevista, a probabilidade que o modelo atribuiu a ela e a classe real. O título fica verde quando o modelo acerta e vermelho quando erra.
+
+O modelo acertou 14 das 15 imagens. O único erro foi um tênis (*Sneaker*) classificado como sandália (*Sandal*), com 70% de probabilidade. Entre os acertos, a menor probabilidade foi a da primeira camisa (*Shirt*), com 65%. As calças (*Trouser*) e o vestido (*Dress*) ficaram entre 99% e 100%.
+
+A figura foi gerada em um treino diferente do da tabela acima, por isso as probabilidades podem não ser exatamente as mesmas ao executar o script.
+
 ## Como instalar
 
 Requer [uv](https://docs.astral.sh/uv/) e Python 3.14 ou superior.
