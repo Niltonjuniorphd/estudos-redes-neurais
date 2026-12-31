@@ -12,3 +12,8 @@ dependencies = [
     "scikit-learn>=1.10.0",
     "tensorflow>=2.22.1",
 ]
+
+[project.optional-dependencies]
+gpu = [
+    "tensorflow[and-cuda]>=2.22.1",
+]

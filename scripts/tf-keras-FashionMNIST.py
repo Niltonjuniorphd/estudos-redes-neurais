@@ -8,7 +8,9 @@ os.environ["TF_CPP_MIN_LOG_LEVEL"] = "3"
 import tensorflow as tf
 import keras
 import numpy as np
-# print(tf.config.list_physical_devices("GPU"))  # [] = usando CPU
+# Report the detected device; TensorFlow falls back to the CPU when no GPU is found
+gpus = tf.config.list_physical_devices('GPU')
+print('Device:', 'GPU' if gpus else 'CPU')
 
 #%%
 print(tf.__version__)

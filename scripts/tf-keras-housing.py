@@ -5,6 +5,11 @@ from sklearn.preprocessing import StandardScaler
 import pandas as pd
 import matplotlib.pyplot as plt
 import keras
+import tensorflow as tf
+
+# Report the detected device; TensorFlow falls back to the CPU when no GPU is found
+gpus = tf.config.list_physical_devices('GPU')
+print('Device:', 'GPU' if gpus else 'CPU')
 
 #%%
 housing = fetch_california_housing()

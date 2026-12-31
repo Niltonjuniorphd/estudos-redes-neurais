@@ -71,8 +71,16 @@ cd estudos-redes-neurais
 uv sync
 ```
 
+Em máquinas com GPU NVIDIA, instale também as bibliotecas CUDA (cerca de 5 GB), usando o extra `gpu`:
+
+```bash
+uv sync --extra gpu
+```
+
+Repita a opção `--extra gpu` nos próximos `uv sync`; sem ela, as bibliotecas são removidas.
+
 ## Como executar
 
 Os scripts são divididos em células `# %%`. No VS Code, com as extensões Python e Jupyter, selecione o interpretador do `.venv` e execute cada célula com `Shift+Enter`.
 
-O dataset é baixado automaticamente na primeira execução. Não é necessário ter GPU.
+O dataset é baixado automaticamente na primeira execução. Não é necessário ter GPU: os scripts usam a GPU quando o TensorFlow a detecta e, caso contrário, usam a CPU. O dispositivo detectado é exibido no início da execução.
