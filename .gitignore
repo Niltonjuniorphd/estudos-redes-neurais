@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Secrets and local settings
+.env
+.claude/settings.local.json
+
+# Notebook checkpoints
+.ipynb_checkpoints/
